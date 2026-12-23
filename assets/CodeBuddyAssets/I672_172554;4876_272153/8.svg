@@ -1,0 +1,22 @@
+<svg width="22" height="24" viewBox="0 0 22 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_677_173199)">
+<g filter="url(#filter0_d_677_173199)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M15.2326 17.5256H11.5246V19.0562H14.2031V20.9694H5.7848V19.0562H8.46336V17.5256H4.75534C4.26725 17.5256 3.87158 17.13 3.87158 16.6419V13.3164H5.40213V15.6201C5.40213 16.0385 5.74137 16.3776 6.15964 16.3776H13.8282C14.2466 16.3776 14.5857 16.0385 14.5857 15.6201V13.3164H16.1164V16.6419C16.1164 17.13 15.7207 17.5256 15.2326 17.5256ZM6.55014 12.1685V3.48987C6.55014 3.21098 6.77625 2.98486 7.05514 2.98486H12.9328C13.2117 2.98486 13.4378 3.21098 13.4378 3.48987V12.1685H6.55014ZM12.9328 15.2296H7.05514C6.77625 15.2296 6.55014 15.0036 6.55014 14.7246V13.3164H13.4378V14.7246C13.4378 15.0036 13.2117 15.2296 12.9328 15.2296Z" fill="var(--Mobile-----M-C001, #D9F3FF)"/>
+</g>
+<path d="M5.40186 15.6201C5.40186 16.0385 5.74145 16.3779 6.15967 16.3779H13.8286C14.2469 16.3778 14.5854 16.0384 14.5854 15.6201V13.3164H16.1167V16.6416C16.1167 17.1296 15.7209 17.5253 15.2329 17.5254H11.5249V19.0566H14.2036V20.9697H5.78467V19.0566H8.46338V17.5254H4.75537C4.26734 17.5253 3.87158 17.1296 3.87158 16.6416V13.3164H5.40186V15.6201ZM13.438 14.7246C13.438 15.0036 13.2119 15.2294 12.9331 15.2295H7.05518C6.77634 15.2294 6.55029 15.0036 6.55029 14.7246V13.3164H13.438V14.7246ZM13.438 12.1689H6.55029V9.8877H13.438V12.1689Z" fill="var(--------T005_--, #8CDF7F)"/>
+</g>
+<defs>
+<filter id="filter0_d_677_173199" x="3.87158" y="2.98486" width="13.1435" height="19.7824" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="0.898876" dy="1.79775"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.75 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_677_173199"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_677_173199" result="shape"/>
+</filter>
+<clipPath id="clip0_677_173199">
+<rect width="23.3708" height="23.3708" fill="white" transform="translate(-2.01172)"/>
+</clipPath>
+</defs>
+</svg>

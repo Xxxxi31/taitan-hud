@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>手游横屏效果预览</title>
+<style>
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;background:#050a11;color:#dff7ff;font-family:"Segoe UI","Microsoft YaHei",sans-serif;overflow:hidden}.preview{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:18px;background:radial-gradient(circle at 50% 45%,#18334a 0,#08121e 50%,#03070c 100%)}.label{font-size:12px;letter-spacing:3px;color:#7fa4b8}.viewport{position:relative;width:min(96vw,calc(88vh * 16 / 9));aspect-ratio:16/9;overflow:hidden}.stage{position:absolute;left:0;top:0;width:2560px;height:1440px;transform-origin:0 0}.phone{position:absolute;inset:30px;padding:34px 112px;border:7px solid #344b5b;border-radius:125px;background:linear-gradient(145deg,#242c32,#080b0e 46%,#1b2329);box-shadow:0 70px 190px rgba(0,0,0,.65),inset 0 0 0 7px #050709}.phone:before{content:"";position:absolute;left:42px;top:50%;width:34px;height:34px;transform:translateY(-50%);border-radius:50%;background:#030506;box-shadow:inset 0 0 0 6px #202a31}.phone:after{content:"";position:absolute;right:42px;top:50%;width:54px;height:54px;transform:translateY(-50%);border:3px solid #2c3942;border-radius:50%}.screen{width:100%;height:100%;overflow:hidden;border-radius:70px;background:#07101a;box-shadow:0 0 0 3px #344a57}.screen iframe{width:100%;height:100%;border:0;display:block}.hint{font-size:11px;color:#678393;text-align:center}@media(max-height:520px){.preview{padding:5px;gap:3px}.label,.hint{display:none}.viewport{width:min(98vw,calc(98vh * 16 / 9))}}
+</style>
+</head>
+<body>
+<main class="preview">
+  <div class="label">MOBILE LANDSCAPE PREVIEW · 2560 × 1440</div>
+  <div class="viewport" id="viewport"><div class="stage" id="stage"><div class="phone"><div class="screen"><iframe src="./index.html?mobilePreview=1" title="移动端 FPS Demo"></iframe></div></div></div></div>
+  <div class="hint">高度 1440 的横屏输出预览；游戏直接使用高分辨率横屏视口呈现。</div>
+</main>
+<script>
+const viewport=document.getElementById('viewport'),stage=document.getElementById('stage');
+function fitPreview(){stage.style.transform=`scale(${viewport.clientWidth/2560})`}
+new ResizeObserver(fitPreview).observe(viewport);fitPreview();
+</script>
+</body>
+</html>
